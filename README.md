@@ -16,9 +16,6 @@
 - TCPClient / TCPListener
 - Multi-threading
 
-## 🖥️ Ekran Görüntüsü
-
-![Screenshot](ekran-goruntuleri/chat-ui.png)
 
 ## 🧪 Nasıl Çalıştırılır?
 
@@ -32,6 +29,3 @@
 - Varsayılan IP: `127.0.0.1`
 - Varsayılan port: `5000`
 
-## 📄 Lisans
-
-MIT Lisansı
