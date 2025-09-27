@@ -1,0 +1,36 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Build results
+[Bb]in/
+[Oo]bj/
+
+# Rider / JetBrains
+.idea/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.cache
+
+# System files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# NuGet packages
+packages/
+*.nupkg
+*.snupkg
+project.lock.json
+
+# Test results
+TestResults/
+*.trx
+*.coverage
+*.coveragexml
+
+# Publish files
+*.Publish.xml
